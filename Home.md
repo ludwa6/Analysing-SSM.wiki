@@ -9,7 +9,9 @@ where data scientists meet land managers over the issue of Surface Soil Moisture
 - Imgur album: [Booting up the "Sense-Able Farm](https://imgur.com/a/3cutPO3)
 - repo: [Walt's LabNotebook of "unboxing" process](https://github.com/ludwa6/soil_sensing)
 
-## Monitoring & Evaluation
+## Monitoring & Evaluation:
+
+- [Francesco's project repo](https://github.com/checcomi/valeDaLama/)
 
 ## For further reading: 
 
