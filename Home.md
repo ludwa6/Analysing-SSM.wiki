@@ -4,7 +4,10 @@ where data scientists meet land managers over the issue of Surface Soil Moisture
 ## Context
 
 ## Technology & Deployment
-see [Walt's LabNotebook of "unboxing" process](https://github.com/ludwa6/soil_sensing)
+
+- Imgur album: [Testing the Parrot FlowerPower](https://imgur.com/a/sQpZbBw)
+- Imgur album: [Booting up the "Sense-Able Farm](https://imgur.com/a/3cutPO3)
+- repo: [Walt's LabNotebook of "unboxing" process](https://github.com/ludwa6/soil_sensing)
 
 ## Monitoring & Evaluation
 
