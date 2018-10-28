@@ -2,6 +2,7 @@
 where data scientists meet land managers over the issue of Surface Soil Moisture
 
 ## Context
+- [The Mother Ship](https://www.growobservatory.org) for all participants in this Citizen Observatory
 
 ## Technology & Deployment
 
