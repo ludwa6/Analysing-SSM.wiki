@@ -7,3 +7,8 @@ where data scientists meet land managers over the issue of Surface Soil Moisture
 see [Walt's LabNotebook of "unboxing" process](https://github.com/ludwa6/soil_sensing)
 
 ## Monitoring & Evaluation
+
+## For further reading: 
+
+- [Precision Agriculture project](https://github.com/Mjrovai/Python4DS/tree/master/ArduFarmBot_Data_Analysis)
+- more links...
