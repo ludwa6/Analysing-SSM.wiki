@@ -18,6 +18,6 @@ where data scientists meet land managers over the issue of Surface Soil Moisture
 
 ## For further reading: 
 
-- [Precision Agriculture project](https://github.com/Mjrovai/Python4DS/tree/master/ArduFarmBot_Data_Analysis) on small scale, using Arduino FarmBot
-- more links: including [[Tests|Tests]] or [Tests](./Tests.md) (raw)
+- [Precision Agriculture project](https://github.com/Mjrovai/Python4DS/tree/master/ArduFarmBot_Data_Analysis) on small scale, using Arduino FarmBot;
+- more links: including [[Tests|Tests]] or [Tests](./Tests.md) (raw) ; [[Projects|Projects]]
 
