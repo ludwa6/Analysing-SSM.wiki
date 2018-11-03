@@ -5,3 +5,4 @@ tests that are either yet to be done, or in process...
 - A two-way link between pages on this wiki
 	- works: using syntax [[home page|Home]]
 - offline editing using Macdown (compatible syntax?)
+	- well... it works, but syntax is not identical
