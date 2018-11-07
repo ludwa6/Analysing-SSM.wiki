@@ -10,7 +10,7 @@ where data scientists meet land managers over the issue of Surface Soil Moisture
 
 - Imgur album: [Testing the Parrot FlowerPower](https://imgur.com/a/sQpZbBw)
 - Imgur album: [Booting up the "Sense-Able Farm](https://imgur.com/a/3cutPO3)
-- repo: [Walt's LabNotebook of "unboxing" process](https://github.com/ludwa6/soil_sensing)
+- repo: [Walt's LabNotebook of "unboxing" process](https://github.com/ludwa6/soil_sensing), and [an updated version](https://colab.research.google.com/github/ludwa6/soil_sensing/blob/master/.ipynb_checkpoints/sensor_test1-checkpoint.ipynb#scrollTo=OUz1LNKxzez8)
 - repo: [GROW Observatory](https://github.com/growobservatory)
 
 ## Monitoring & Evaluation:
