@@ -1,3 +1,3 @@
-Links:
-- https://github.com/ludwa6/Analysing-SSM/wiki/Tests
-- https://github.com/ludwa6/Analysing-SSM/wiki/Home
+Useful Links:
+- [Project home](https://github.com/ludwa6/Analysing-SSM/)
+- [GROW Observatory](https://github.com/growobservatory)
