@@ -11,13 +11,13 @@ where data scientists meet land managers over the issue of Surface Soil Moisture
 - Imgur album: [Testing the Parrot FlowerPower](https://imgur.com/a/sQpZbBw)
 - Imgur album: [Booting up the "Sense-Able Farm](https://imgur.com/a/3cutPO3)
 - repo: [Walt's LabNotebook of "unboxing" process](https://github.com/ludwa6/soil_sensing)
+- repo: [GROW Observatory](https://github.com/growobservatory)
 
 ## Monitoring & Evaluation:
 
 - [Francesco's project repo](https://github.com/checcomi/valeDaLama/)
 
-## For further reading: 
+## Research:
 
 - [Precision Agriculture project](https://github.com/Mjrovai/Python4DS/tree/master/ArduFarmBot_Data_Analysis) on small scale, using Arduino FarmBot;
 - more links: including [[Tests|Tests]] or [Tests](./Tests.md) (raw) ; [[Projects|Projects]]
-
