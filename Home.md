@@ -19,8 +19,3 @@ where data scientists meet land managers over the issue of Surface Soil Moisture
 
 - [Francesco's project repo](https://github.com/checcomi/valeDaLama/)
 - [Animated GIF](https://i.imgur.com/yB5z2Ki.gifv) of a SSM heatmap; also [MP4](https://i.imgur.com/yB5z2Ki.mp4), and from [sharing link](https://imgur.com/a/CVzIfhZ)
-
-## Research:
-
-- [Precision Agriculture project](https://github.com/Mjrovai/Python4DS/tree/master/ArduFarmBot_Data_Analysis) on small scale, using Arduino FarmBot;
-- more links: including [[Tests|Tests]] or [Tests](./Tests.md) (raw) ; [[Projects|Projects]]
