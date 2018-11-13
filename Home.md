@@ -18,6 +18,7 @@ where data scientists meet land managers over the issue of Surface Soil Moisture
 ## Monitoring & Evaluation:
 
 - [Francesco's project repo](https://github.com/checcomi/valeDaLama/)
+- ![Animated GIF](https://i.imgur.com/yB5z2Ki.gifv) of a SSM heatmap
 
 ## Research:
 
